@@ -12,3 +12,5 @@
 /html
 /pkg
 Gemfile.lock
+config.bat
+node_modules
